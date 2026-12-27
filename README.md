@@ -1,42 +1,37 @@
-# 🧬 DNA Analyzer Tools
+# DNA RNA Analyzer
 
-A simple Python package to analyze DNA sequences. 
-This project can validate DNA, convert DNA to RNA, find length, GC content, base count, base percentage and reverse complement.
+A simple Python program that reads a FASTA file, analyzes the DNA sequence and saves a base composition graph.
 
-## ✨ Features
+## What it does
 
-- Validate DNA sequence (only A, T, G, C allowed)
-- Convert DNA to RNA
-- Convert RNA to Codon
-- Find DNA length
-- Calculate GC Content (%)
-- Count A, T, G, C bases
-- Calculate Base Percentage
-- Find Reverse Complement
-- Asks for another file, if previous one is wrong
-- When a correct file is executed, code stops
+- Checks if the FASTA file is valid
+- Shows header and sequence length
+- Shows base count and base percentage
+- Saves a base composition bar graph as PNG
+- Shows GC content
+- Shows reverse complement
+- Converts DNA to RNA
+- Shows codons
 
-## 🧪 Example
-- enter your fasta file path:
-- header is:
-- length: 
-- count of bases are:
-- count of A is 
-- count of T is
-- count of G is 
-- count of C is
-- percentage of bases are:
-- percentage of A is
-- percentage of T is 
-- percentage of G is 
-- percentage of C is 
-- gc content:
-- reverse complement is: 
-- RNA sequence is:
-- Codon is: 
+## Requirements
 
-## 🧾 Sample txt file provided in the samples folder
-- Just download and enter its path.
+- Python 3
+- matplotlib
 
+Install matplotlib:
 
+    pip install matplotlib
 
+## How to Run
+
+1. Download this repository.
+2. Open `main_2.py`.
+3. Replace `FastaFilePath` with your FASTA file path.
+4. Replace `pngFilePath` with the name for your graph, for example `graph.png`.
+5. Run `main_2.py`.
+
+## Files
+
+- `main_2.py` : main program
+- `tools_dna/` : functions used by the program
+- `Samples/` : sample files
