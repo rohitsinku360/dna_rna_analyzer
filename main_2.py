@@ -18,7 +18,7 @@ else:
         bases = base_percentage.keys()
         values = base_percentage.values()
         plt.bar(bases, values)
-        plt.title("BASE COMPOSITION OF HBB", fontsize=20)
+        plt.title("BASE COMPOSITION OF Sample gene", fontsize=20)
         plt.xlabel("NITROGENOUS BASES", fontsize=14)
         plt.ylabel("PERCENTAGE (%)", fontsize=14)
         plt.tight_layout()
