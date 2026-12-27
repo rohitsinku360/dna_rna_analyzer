@@ -1,4 +1,5 @@
 def base_per(dna):
+    percentage={}
     A_count=dna.upper().count("A")
     T_count=dna.upper().count("T")
     G_count=dna.upper().count("G")
@@ -8,6 +9,7 @@ def base_per(dna):
     T_per=round((T_count/len(dna))*100,2)
     G_per=round((G_count/len(dna))*100,2)
     C_per=round((C_count/len(dna))*100,2)
-    return f"percentage of A is {A_per} {per}\npercentage of T is {T_per} {per}\npercentage of G is {G_per} {per}\npercentage of C is {C_per} {per}"
+    percentage.update({"A":A_per,"T":T_per,"G":G_per,"C":C_per})
+    return percentage
     
     
