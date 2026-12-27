@@ -21,6 +21,8 @@ else:
         plt.title("BASE COMPOSITION OF HBB", fontsize=26)
         plt.xlabel("NITROGENOUS BASES", fontsize=26)
         plt.ylabel("PERCENTAGE (%)", fontsize=26)
+        plt.tight_layout()
+     plt.savefig("path",dpi=300)
         print("GC content:", gc_content(seq))
         print("Reverse complement:", rev_comp(seq))
         print("RNA sequence:", dna_to_rna(seq))
