@@ -1,7 +1,7 @@
 from tools_dna import fasta_validate, dna_to_rna, len_dna, count_base, base_per, gc_content, rev_comp, codon
 import matplotlib.pyplot as plt
 try:
-    dna="FastaFilePath"
+    dna ="FastaFilePath"
     with open(dna, "r") as f:
         data = f.read()
 except FileNotFoundError:
@@ -18,15 +18,14 @@ else:
         bases = base_percentage.keys()
         values = base_percentage.values()
         plt.bar(bases, values)
-        plt.title("BASE COMPOSITION OF HBB", fontsize=26)
-        plt.xlabel("NITROGENOUS BASES", fontsize=26)
-        plt.ylabel("PERCENTAGE (%)", fontsize=26)
+        plt.title("BASE COMPOSITION OF HBB", fontsize=20)
+        plt.xlabel("NITROGENOUS BASES", fontsize=14)
+        plt.ylabel("PERCENTAGE (%)", fontsize=14)
         plt.tight_layout()
-     plt.savefig("path",dpi=300)
+        plt.savefig("pngFilePath",dpi=300)
         print("GC content:", gc_content(seq))
         print("Reverse complement:", rev_comp(seq))
         print("RNA sequence:", dna_to_rna(seq))
-        print("codon sequence is:",codon(seq))      
+        print("codon sequence is:",codon(seq))
     else:
         print("Invalid input!")
-    
