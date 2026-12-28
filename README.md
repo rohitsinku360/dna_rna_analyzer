@@ -35,3 +35,4 @@ Install matplotlib:
 - `main_2.py` : main program
 - `tools_dna/` : functions used by the program
 - `Samples/` : sample files
+- `Visualisation/` : Graphs
