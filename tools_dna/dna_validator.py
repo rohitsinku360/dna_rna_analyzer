@@ -1,5 +1,5 @@
 def fasta_validate(data):
-	sequence ={"A","T","G","C"}
+	sequence ={"A","T","G","C","N"}
 	if len(data)==0:
 		print("empty file!")
 		return False
@@ -12,6 +12,9 @@ def fasta_validate(data):
 		elif ">" not in header:
 			print("invalid header starter!")
 			return False
+		elif header.startswith(">")!=True:
+		    print("invalid header starter!")
+		    return False	
 		elif len(seq)==0:
 			print("sequence not found !")
 			return False
@@ -20,12 +23,3 @@ def fasta_validate(data):
 			print("invalid sequence!")
 			return False
 	return True
-			
-			
-			
-	
-	
-	
-			
-		
-		
