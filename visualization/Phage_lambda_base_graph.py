@@ -21,3 +21,6 @@ else:
         plt.tight_layout()
         plt.savefig("PngFilePath",dpi=300)
         plt.show()
+    else:
+        print("Invalid input!")
+ 
