@@ -9,8 +9,8 @@ else:
     if fasta_validate(data) == True:
         seq = "".join(data.splitlines()[1:]).strip()
         header = data.splitlines()[0]        
-        header_clean = header.lstrip('>')
-        parts = header_clean.split(maxsplit=1)
+        clean_header = header.lstrip('>')
+        parts = clean_header.split(maxsplit=1)
         accession = parts[0]
         description = parts[1]
         print("Accession:", accession)
