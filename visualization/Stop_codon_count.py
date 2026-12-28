@@ -10,7 +10,7 @@ else:
     if fasta_validate(data)==True:
         seq="".join(data.splitlines()[1:]).strip().upper()
         codons=codon(seq)
-        stop_count={"TAA":codons.count("TAA"),"TAG":codons.count("TAG"),"TGA":codons.count("TGA")
+        stop_count={"TAA":codons.count("TAA"),"TAG":codons.count("TAG"),"TGA":codons.count("TGA")}
         bars=plt.bar(stop_count.keys()
 stop_count.values(),color=["red","green","orange"])
         plt.bar_label(bars, fmt="{:,.0f}",padding=3)
