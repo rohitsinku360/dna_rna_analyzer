@@ -14,7 +14,7 @@ else:
         bars=plt.bar(stop_count.keys()
 stop_count.values(),color=["red","green","orange"])
         plt.bar_label(bars, fmt="{:,.0f}",padding=3)
-        plt.title("Stop Codons", 
+        plt.title("Stop Codons of sample gene", 
 fontsize=14)
         plt.xlabel("STOP CODON",fontsize=14)
         plt.ylabel("COUNT", fontsize=14)
