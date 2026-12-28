@@ -8,7 +8,7 @@ except FileNotFoundError:
     print("File not found!")
 else:
     if fasta_validate(data) == True:
-        seq = "".join(data.splitlines()[1:]).strip()
+        seq = "".join(data.splitlines()[1:]).strip().upper()
         base_percentage = base_per(seq)
         bases = base_percentage.keys()
         values = base_percentage.values()
