@@ -1,6 +1,6 @@
 def gc_content(dna):
-    per="%"
-    gc_per=round(((dna.upper().count("G")+dna.upper().count("C"))/len(dna))*100,2)        
+    per = "%"
+    gc = dna.upper().count("G") + dna.upper().count("C")
+    total = len(dna) - dna.upper().count("N")
+    gc_per = round((gc / total) * 100, 2)
     return f"{gc_per} {per}"
-          
-    
