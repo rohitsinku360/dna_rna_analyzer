@@ -7,7 +7,7 @@ except FileNotFoundError:
     print("File not found!")
 else:
     if fasta_validate(data) == True:
-        seq = "".join(data.splitlines()[1:]).strip()
+        seq = "".join(data.splitlines()[1:]).strip().upper()
         header = data.splitlines()[0]        
         clean_header = header.lstrip('>')
         parts =clean_header.split(maxsplit=1)
