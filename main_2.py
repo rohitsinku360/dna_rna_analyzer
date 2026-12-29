@@ -1,6 +1,6 @@
 from tools_dna import fasta_validate, dna_to_rna, len_dna, count_base, base_per, gc_content, rev_comp, codon, stop_codon, cds_translate 
 try:
-    dna ="/storage/emulated/0/Dna_analyzer_tools/U49845_yeast.fasta"
+    dna ="FastaFilePath"
     with open(dna, "r") as f:
         data = f.read()
 except FileNotFoundError:
