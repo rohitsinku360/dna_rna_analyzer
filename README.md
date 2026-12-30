@@ -17,10 +17,12 @@ A Python program that analyzes DNA sequences using custom-built tools, without u
     - Stops translation at the first stop codon
     - Uses `X` for unknown codons such as `NNN`
 - Compares the beta-globin (HBB) protein of humans with other species and calculates percentage similarity
-- Saves colour-coded bar graphs using matplotlib
+- Compares DNA sequences base by base and highlights the positions where they differ
+- Saves colour-coded graphs and sequence alignments using matplotlib
     - Base composition graph
     - Stop codon count graph
     - HBB protein similarity graph
+    - Human vs chimpanzee HBB DNA alignment
 
 ## HBB protein similarity with human
 
@@ -34,6 +36,21 @@ A Python program that analyzes DNA sequences using custom-built tools, without u
 ![HBB similarity graph](visualization/hbb_similarity_graph.png)
 
 The closer the evolutionary relationship, the more similar the protein. About half of it has not changed from fish to human.
+
+## Human vs chimpanzee HBB DNA
+
+The human and chimpanzee HBB proteins are 100% identical, so I compared their DNA coding sequences base by base.
+
+Out of 444 bases, only 1 base is different, at position 9:
+
+- Human: `CAT`
+- Chimpanzee: `CAC`
+
+Both codons code for histidine, so the protein does not change. This is a synonymous change.
+
+![Human vs chimpanzee HBB alignment](visualization/human_chimp_hbb_alignment.png)
+
+First 30 bases of the coding sequence. The differing base at position 9 is shown in red.
 
 ## Project structure
 
@@ -61,6 +78,7 @@ The closer the evolutionary relationship, the more similar the protein. About ha
     - `Base_Composition_graph.py`
     - `Stop_codon_count.py`
     - `hbb_similarity_graph.png`
+    - `human_chimp_hbb_alignment.png`
 
 ## Requirements
 
@@ -93,7 +111,7 @@ For the human HBB CDS (`NM_000518.5`, CDS location 51-494):
     Length: 444
     Base count: {'A': 88, 'T': 107, 'G': 136, 'C': 113, 'N': 0}
     GC content: 56.08 %
-    protein: MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+    protein: [STRIPPED 147 bytes]
 
 For the species comparison:
 
