@@ -15,7 +15,8 @@ seq3= "".join(chimpanzee_hbb.splitlines()[1:]).strip()
 seq4= "".join(zebrafish_hbb.splitlines()[1:]).strip()
 seq5="".join(chicken_hbb.splitlines()[1:]).strip()
 
-#identification of different '''base of human and chimpanzee
+#identification of different
+ '''base of human and chimpanzee
 n0=0
 position=0
 for a,b in zip(seq1,seq3):
