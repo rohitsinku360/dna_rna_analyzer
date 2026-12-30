@@ -9,3 +9,4 @@ from.codon_table import codon_table
 from.rna_to_codon import codon
 from.stopcodon_count import stop_codon
 from.cds_translation import cds_translate
+from.fetchfasta import fetch_fasta
