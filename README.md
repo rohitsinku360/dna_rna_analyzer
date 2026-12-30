@@ -31,7 +31,7 @@ A Python program that analyzes DNA sequences using custom-built tools, without u
 | Chicken | 69.39% |
 | Zebrafish | 49.66% |
 
-![HBB similarity graph](visualization/hbb_similarity_graph.png)
+![HBB similarity graph](visualization/similarity_graph.png)
 
 The closer the evolutionary relationship, the more similar the protein. About half of it has not changed from fish to human.
 
