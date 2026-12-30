@@ -30,6 +30,7 @@ for a,b in zip(human_protein,mouse_protein):
     else:
         n1+=1
 p1=(n1/len(human_protein)*100)
+# print("percentage similarity of human and mouse hbb: ", round(p1, 2))
 
 #human vs chimpanzee
 n2=0
@@ -39,6 +40,7 @@ for a,b in zip(human_protein,chimpanzee_protein):
     else:
         n2+=1
 p2=(n2/len(human_protein)*100)
+# print("percentage similarity of human and chimpanzee hbb: ", round(p2, 2))
 
 #human vs zebrafish
 n3=0
@@ -48,6 +50,7 @@ for a,b in zip(human_protein,zebrafish_protein):
     else:
         n3+=1
 p3=(n3/len(human_protein)*100)
+# print("percentage similarity of human and zebrafish hbb: ", round(p3, 2))
 
 #human vs chicken
 n4=0
@@ -57,7 +60,7 @@ for a,b in zip(human_protein,chicken_protein):
     else:
         n4+=1
 p4=(n4/len(human_protein)*100)
-
+# print("percentage similarity of human and chicken hbb: ", round(p4, 2))
 
 #graph
 names={"chimpanzee":p2,"mouse":p1,"chicken":p4,"zebrafish":p3}
