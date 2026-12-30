@@ -1,5 +1,5 @@
 from tools_dna import fasta_validate, dna_to_rna, len_dna, count_base, base_per, gc_content, rev_comp, codon, stop_codon, cds_translate, fetch_fasta
-data=fetch_fasta("U49845.1")
+data=fetch_fasta("AccessionNumber",start,stop)
 if fasta_validate(data) == True:
     seq = "".join(data.splitlines()[1:]).strip()
     header = data.splitlines()[0]     
