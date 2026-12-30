@@ -15,6 +15,20 @@ seq3= "".join(chimpanzee_hbb.splitlines()[1:]).strip()
 seq4= "".join(zebrafish_hbb.splitlines()[1:]).strip()
 seq5="".join(chicken_hbb.splitlines()[1:]).strip()
 
+#identification of different '''base of human and chimpanzee
+n0=0
+position=0
+for a,b in zip(seq1,seq3):
+    if a==b:
+        position+=1
+        pass
+    else:
+        n0+=1
+        position+=1
+        print("different base at position: ",position)
+        print("base of human: ",a,"and","base of chimpanzee: ",b)
+print("count of different bases of human and chimpanzee: ",n0)'''
+
 #translation
 human_protein=cds_translate(codon(dna_to_rna(seq1)))
 mouse_protein=cds_translate(codon(dna_to_rna(seq2)))
