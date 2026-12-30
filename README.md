@@ -4,7 +4,7 @@ A Python program that reads a FASTA file and analyzes the DNA sequence using cus
 
 ## What it does
 
-- Validates whether the input file is a proper FASTA file
+- Fetches a sequence directly from NCBI using an accession number, with optional start and stop positions for CDS
 - Parses the FASTA header into accession, CDS location (if present) and description
 - Shows sequence length
 - Shows base count and base percentage (A, T, G, C)
