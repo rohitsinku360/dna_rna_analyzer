@@ -3,8 +3,6 @@ import matplotlib.pyplot as plt
 
 #human hbb
 human_seq, human_protein= fetch_protein("NM_000518.5", 51, 494)
-print(len(human_seq))
-print(len(human_protein))
 
 #chimp hbb
 chimp_seq,chimp_protein=fetch_protein("XM_508242.4", 171, 614)
@@ -46,7 +44,6 @@ sim_per.append(human_chimp_Pr)
 sim_per.append(human_mouse_Pr)
 sim_per.append(human_chicken_Pr)
 sim_per.append(human_zebrafish_Pr)
-print(sim_per)
 species=["Chimpanzee","Mouse","Chicken","Zebrafish"]
 bars=plt.bar(species,sim_per)
 plt.bar_label(bars,fmt="%.2f%%",padding=3)
