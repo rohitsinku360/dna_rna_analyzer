@@ -39,7 +39,7 @@ A Python program that analyzes DNA sequences using custom-built tools, without u
 | Chicken | 69.39% |
 | Zebrafish | 49.66% |
 
-![HBB similarity graph](visualization/HBB_similarity_ graph.png)
+![HBB similarity graph](visualization/HBB_similarity_graph.png)
 
 The closer the evolutionary relationship, the more similar the protein. Primates are the closest, then other mammals, then birds, and fish are the farthest. About half of the protein has not changed from fish to human.
 
